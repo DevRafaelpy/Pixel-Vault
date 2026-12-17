@@ -14,6 +14,18 @@ Aplicativo desktop desenvolvido em **Python** com **Tkinter** e **SQLite** para 
 
 ---
 
+## 🖼️ Capturas de Tela
+
+### Tela Principal
+![Tela Principal do PixelVault](pixelvault-principal.png)
+
+### Busca em Tempo Real & Cadastro de Jogos
+| Busca Filtrada | Cadastro de Novo Jogo |
+| :---: | :---: |
+| ![Busca no PixelVault](pixelvault-busca.png) | ![Cadastro no PixelVault](pixelvault-cadastro.png) |
+
+---
+
 ## 🛠️ Tecnologias Utilizadas
 
 - **Python 3** (biblioteca padrão: `tkinter`, `sqlite3`)
